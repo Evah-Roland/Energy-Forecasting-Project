@@ -1,0 +1,17 @@
+{
+    "training_length": 3508,
+    "testing_length": 878,
+    "columns": [
+        "Site",
+        "Energy_Type",
+        "Temperature_C",
+        "Cloud_Cover_%",
+        "Wind_Speed_m_s",
+        "Day_Type",
+        "Season",
+        "year",
+        "month",
+        "day",
+        "hour"
+    ]
+}
